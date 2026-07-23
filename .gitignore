@@ -1,0 +1,13 @@
+/.env
+/storage/logs/*.log
+/storage/cache/*
+/storage/sessions/*
+/storage/contracts/*
+!/storage/logs/.gitkeep
+!/storage/cache/.gitkeep
+!/storage/sessions/.gitkeep
+!/storage/contracts/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep
+.DS_Store
+Thumbs.db

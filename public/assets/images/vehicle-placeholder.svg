@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Araç görseli hazırlanıyor">
+  <rect width="400" height="260" fill="#eef0f3"/>
+  <g transform="translate(100,90)" fill="none" stroke="#9aa3af" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 60 L30 20 Q40 5 60 5 L140 5 Q160 5 170 20 L190 60"/>
+    <rect x="0" y="60" width="200" height="45" rx="10"/>
+    <circle cx="45" cy="108" r="16" fill="#eef0f3"/>
+    <circle cx="155" cy="108" r="16" fill="#eef0f3"/>
+  </g>
+  <text x="200" y="220" font-family="Arial, sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">
+    Görsel hazırlanıyor
+  </text>
+</svg>
